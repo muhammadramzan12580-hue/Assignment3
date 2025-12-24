@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\assignment3\\assignment3\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\assignment3\\assignment3\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\assignment3\\assignment3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\assignment3\\assignment3\\datamodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\datamodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\assignment3\\assignment3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A68E9A1-1404-4F93-A973-ACCF69E7F7A8}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Operation.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Operation.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Operation.cs",
+              "RelativeToolTip": "Assignment3\\Operation.cs",
+              "ViewState": "AgIAAK4AAAAA/v///78pwL8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T23:03:06.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Operation.cs [Design]",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Operation.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Operation.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Operation.cs [Design]",
+              "RelativeToolTip": "Assignment3\\Operation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T22:55:40.109Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataModel.edmx [Diagram1]",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\DataModel.edmx",
+              "RelativeDocumentMoniker": "Assignment3\\DataModel.edmx",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\DataModel.edmx [Diagram1]",
+              "RelativeToolTip": "Assignment3\\DataModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-23T22:28:10.517Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Form1.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Form1.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Form1.cs",
+              "RelativeToolTip": "Assignment3\\Form1.cs",
+              "ViewState": "AgIAAC0AAAAgYWZmZmYewD0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T22:00:04.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Form1.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Form1.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\Assignment3\\Assignment3\\Form1.cs [Design]",
+              "RelativeToolTip": "Assignment3\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T05:01:32.781Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

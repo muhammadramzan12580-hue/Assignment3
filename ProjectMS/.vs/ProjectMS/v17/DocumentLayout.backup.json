@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\projectms\\projectms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|solutionrelative:projectms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\projectms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|solutionrelative:projectms\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|e:\\semester 4\\c#(advance programming)\\assignments \u0026 task\\assignment solved code\\assginemnt 3 solvedassignment\\projectms\\projectms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|solutionrelative:projectms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\projectms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4BF0DC9A-D6CF-4485-86D8-85A03C9A5F39}|ProjectMS\\ProjectMS.csproj|solutionrelative:projectms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Form1.cs",
+              "RelativeDocumentMoniker": "ProjectMS\\Form1.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Form1.cs",
+              "RelativeToolTip": "ProjectMS\\Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAvwBcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T01:53:58.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.cs",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Home.cs",
+              "RelativeDocumentMoniker": "ProjectMS\\Home.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Home.cs",
+              "RelativeToolTip": "ProjectMS\\Home.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAArwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T01:03:33.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Home.cs",
+              "RelativeDocumentMoniker": "ProjectMS\\Home.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Home.cs [Design]",
+              "RelativeToolTip": "ProjectMS\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T00:58:54.148Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Form1.cs",
+              "RelativeDocumentMoniker": "ProjectMS\\Form1.cs",
+              "ToolTip": "E:\\SEMESTER 4\\C#(Advance Programming)\\Assignments \u0026 Task\\Assignment Solved Code\\Assginemnt 3 SolvedAssignment\\ProjectMS\\ProjectMS\\Form1.cs [Design]",
+              "RelativeToolTip": "ProjectMS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T00:41:05.212Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
